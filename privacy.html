@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy Policy · MRZEE Trading</title>
+<meta name="description" content="How the MRZEE Trading app (com.mrzee.trading) collects, uses, protects and deletes your data.">
+<meta name="theme-color" content="#030A1C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030A1C;--card:#071230;--card2:#0A1838;--ln:#16306A;--tx:#E9F1FF;--mu:#9DB0D3;--c:#2FD8FF;--b:#2E8BFF;--g:#22E07A;--y:#FFC928;--r:#FF4D6D;--p:#A77BFF}
+*{box-sizing:border-box}
+html{scroll-padding-top:64px;overflow-anchor:none}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 13.5px/1.55 Inter,system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--c);text-decoration:none}
+.bgfx{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 40% at 85% 0%,rgba(46,139,255,.26),transparent 70%),radial-gradient(50% 35% at 0% 20%,rgba(47,216,255,.10),transparent 70%),var(--bg)}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 28px}
+.top{display:flex;align-items:center;gap:9px;padding:10px 0 2px}
+.ib{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.4px solid #2A4B8F;background:rgba(7,18,48,.7);color:#fff;cursor:pointer;padding:0}
+.ib svg{width:17px;height:17px}
+.brand{display:flex;align-items:center;gap:8px;min-width:0}.brand>div{min-width:0}
+.mz{flex:none;width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.2px rgba(47,216,255,.5),0 0 14px rgba(47,216,255,.35)}
+.brand b{display:block;font:800 15px/1 Poppins,Inter;white-space:nowrap}.brand b span{color:var(--c)}
+.brand small{display:block;margin-top:3px;font:600 8px Inter;letter-spacing:1.1px;color:#CFE0FF;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{margin-left:auto;flex:none;display:flex;align-items:center;gap:5px;padding:6px 10px;border-radius:999px;border:1.4px solid #2A4B8F;background:rgba(7,18,48,.7);font:600 11.5px Inter;color:#fff}
+.lang svg{width:15px;height:15px}
+.hero{position:relative;display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center;padding:12px 0 2px}
+.hero .lbl{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;border:1.3px solid var(--c);color:var(--c);font:800 10.5px Poppins,Inter;letter-spacing:1.2px;background:rgba(47,216,255,.07)}
+.hero .lbl svg{width:12px;height:12px}
+.hero h1{margin:8px 0 0;padding-left:10px;border-left:2.5px solid var(--c);font:800 clamp(25px,7vw,38px)/1.05 Poppins,Inter;letter-spacing:-.5px}
+.hero h1 span{color:var(--c);text-shadow:0 0 18px rgba(47,216,255,.4)}
+.hero p{margin:4px 0 0;padding-left:12.5px;font:500 12.5px Inter;color:#C9DBFF}
+.shield{width:clamp(78px,21vw,140px);height:auto;filter:drop-shadow(0 0 18px rgba(47,216,255,.4))}
+.candles{position:absolute;right:0;top:0;width:60%;height:70%;opacity:.3;pointer-events:none;z-index:-1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.meta span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1.2px solid #234685;background:rgba(7,18,48,.75);font:500 11px Inter;color:#E3ECFF}
+.meta svg{width:13px;height:13px;color:var(--c)}
+.warn{display:flex;align-items:center;gap:9px;margin-top:10px;padding:8px 12px;border-radius:13px;border:1.3px solid var(--y);background:linear-gradient(90deg,rgba(255,201,40,.09),rgba(7,18,48,.6));font:500 12px/1.45 Inter}
+.warn b{color:var(--y);font-weight:800}.warn svg{flex:none;width:22px;height:22px;color:var(--y)}
+.tabs{position:sticky;top:0;z-index:20;margin:12px -14px 0;padding:8px 14px;background:rgba(3,10,28,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(47,216,255,.18)}
+.tabrow{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabrow::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;border:1.2px solid #1E3B78;background:rgba(7,18,48,.85);color:#D6E2FA;font:600 11.5px Inter;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}
+.tab svg{width:14px;height:14px;color:#7FD3FF}
+.tab.on{border-color:var(--c);background:linear-gradient(180deg,rgba(47,216,255,.24),rgba(46,139,255,.14));box-shadow:0 0 10px rgba(47,216,255,.3);color:#fff}
+.tab.on svg{color:#fff}
+.sec-t{display:flex;align-items:center;gap:6px;margin:14px 2px 7px;font:700 13.5px Poppins,Inter}
+.sec-t small{margin-left:auto;font:500 10.5px Inter;color:var(--mu)}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.gl{padding:8px 4px 7px;border-radius:12px;text-align:center;background:linear-gradient(180deg,var(--card2),var(--card));border:1.2px solid var(--ln)}
+.gl i{display:grid;place-items:center;width:28px;height:28px;margin:0 auto 4px;border-radius:9px;font-style:normal}
+.gl i svg{width:16px;height:16px}
+.gl b{display:block;font:700 10.5px/1.2 Inter}.gl small{display:block;margin-top:2px;font:500 8.8px/1.3 Inter;color:var(--mu)}
+.acc{display:grid;gap:7px}
+.it{border-radius:14px;border:1.2px solid var(--ln);background:linear-gradient(90deg,rgba(10,24,56,.95),rgba(7,18,48,.9));overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.it.open{border-color:var(--c);box-shadow:0 0 14px rgba(47,216,255,.18)}
+.hd{width:100%;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 8px;background:none;border:0;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center}
+.ic svg{width:19px;height:19px}
+.ht{flex:1;min-width:0}.ht b{display:block;font:700 13.5px/1.25 Poppins,Inter}.ht small{display:block;margin-top:1px;font:500 11px/1.35 Inter;color:#AFC0E2}
+.gp{flex:none;display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;border:1.2px solid #2B5AA8;background:rgba(3,10,28,.7);font:600 10.5px Inter;white-space:nowrap}
+.gp svg{width:12px;height:12px}
+.gp-m{display:none}
+.chev{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--c);display:grid;place-items:center;color:var(--c);transition:transform .3s}
+.chev svg{width:11px;height:11px}
+.it.open .chev{transform:rotate(180deg);background:rgba(47,216,255,.15)}
+.bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.it.open .bd{grid-template-rows:1fr}
+.bd>div{overflow:hidden}
+.bx{padding:0 12px 12px;font:500 12.5px/1.6 Inter;color:#D3E0F7}
+.bx p{margin:6px 0}.bx b{color:#fff}
+.bx ul{margin:6px 0;padding:0;list-style:none;display:grid;gap:5px}
+.bx li{position:relative;padding:6px 9px 6px 26px;border-radius:9px;background:rgba(3,10,28,.55);border:1px solid #142A5A}
+.bx li:before{content:"";position:absolute;left:10px;top:12px;width:7px;height:7px;border-radius:2px;background:var(--dot,var(--c));box-shadow:0 0 6px var(--dot,var(--c))}
+.bx li.no{--dot:var(--r)}.bx li.ok{--dot:var(--g)}
+.tbl{margin:8px 0;border-radius:10px;overflow:hidden;border:1px solid #1E3B78}
+.tr{display:grid;grid-template-columns:1.2fr 1.5fr auto;gap:8px;align-items:center;padding:7px 9px;border-top:1px solid #142A5A;background:rgba(3,10,28,.55);font-size:12px}
+.tr:first-child{border-top:0;background:#0C1D45;font:700 9.5px Inter;letter-spacing:.8px;color:var(--mu)}
+.tr b{font-weight:700}
+.pill{justify-self:end;padding:2px 8px;border-radius:999px;font:700 10px Inter;white-space:nowrap}
+.pill.n{color:var(--c);background:rgba(47,216,255,.1);border:1px solid rgba(47,216,255,.45)}
+.pill.y{color:var(--g);background:rgba(34,224,122,.1);border:1px solid rgba(34,224,122,.45)}
+.pill.o{color:var(--y);background:rgba(255,201,40,.1);border:1px solid rgba(255,201,40,.45)}
+.note{margin-top:8px;padding:8px 11px;border-radius:10px;background:rgba(47,216,255,.07);border:1px solid rgba(47,216,255,.3);font-size:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:8px 14px;border-radius:11px;font:700 12.5px Inter;color:#04101F;background:linear-gradient(90deg,#2E8BFF,#2FD8FF)}
+.btn.red{color:#fff;background:linear-gradient(90deg,#C81E3E,#FF4D6D)}
+.cts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}
+.cts a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:11px;background:rgba(3,10,28,.55);border:1px solid #1E3B78;color:#fff;min-width:0}
+.cts a span{min-width:0}.cts a small{display:block;font:500 10.5px Inter;color:var(--mu)}.cts a b{display:block;font:700 12px Inter;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cts i{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-size:13px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;padding:10px 0;border-top:1.2px solid rgba(47,216,255,.3);border-bottom:1.2px solid rgba(47,216,255,.3)}
+.trust div{display:flex;align-items:center;justify-content:center;gap:6px;padding:0 4px;font:600 11px/1.25 Inter;text-align:left}
+.trust div+div{border-left:1px solid #2A4B8F}
+.trust svg{flex:none;width:18px;height:18px}
+.foot{margin-top:12px;text-align:center;font:500 11.5px/1.6 Inter;color:#C9D6F0}
+.foot a{font-weight:700}.foot small{display:block;margin-top:5px;color:#6E83A8;font-size:10.5px}
+@media (max-width:560px){
+ .lang span{display:none}.lang{padding:7px}
+ .gp{display:none}.gp-m{display:inline-flex;margin-top:4px;align-items:center;gap:4px;padding:1px 8px;border-radius:999px;border:1px solid #2B5AA8;font:600 10px Inter;width:max-content}
+ .tr{grid-template-columns:1fr auto;row-gap:2px}.tr .why{grid-column:1/-1;order:3;color:var(--mu);font-size:11px}
+ .tr:first-child .why{display:none}
+ .cts{grid-template-columns:1fr}
+ .trust div{flex-direction:column;text-align:center;gap:3px;font-size:10px}
+}
+</style>
+</head>
+<body>
+<div class="bgfx"></div>
+<div class="wrap">
+
+<header class="top">
+  <button class="ib" id="back" aria-label="Back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+  <div class="brand"><img class="mz" alt="MRZEE Trading logo" src="__LOGO__"><div><b>MRZEE <span>TRADING</span></b><small>SMART TRADERS • SMART FUTURE</small></div></div>
+  <div class="lang" title="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span>English</span></div>
+</header>
+
+<section class="hero" id="overview">
+  <svg class="candles" viewBox="0 0 300 160" preserveAspectRatio="none"><g fill="#2E8BFF">
+    <rect x="20" y="90" width="7" height="30"/><rect x="45" y="70" width="7" height="40"/><rect x="70" y="80" width="7" height="25"/><rect x="95" y="55" width="7" height="40"/><rect x="230" y="40" width="7" height="35"/><rect x="255" y="25" width="7" height="45"/><rect x="280" y="10" width="7" height="40"/></g>
+    <g stroke="#2E8BFF" stroke-width="1.5"><path d="M23.5 80v50M48.5 60v60M73.5 70v45M98.5 45v60M233.5 30v55M258.5 15v65M283.5 2v55"/></g></svg>
+  <div>
+    <span class="lbl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg>PRIVACY</span>
+    <h1>Privacy <span>Policy</span></h1>
+    <p>How MRZEE APP handles your data</p>
+  </div>
+  <svg class="shield" viewBox="0 0 220 220" aria-hidden="true">
+    <defs>
+      <linearGradient id="gS1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE9FF"/><stop offset=".5" stop-color="#2E8BFF"/><stop offset="1" stop-color="#1B3FB8"/></linearGradient>
+      <linearGradient id="gS2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2F7A"/><stop offset="1" stop-color="#061642"/></linearGradient>
+      <linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AF1FF"/><stop offset="1" stop-color="#22B8F0"/></linearGradient>
+      <radialGradient id="pad" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2FD8FF" stop-opacity=".55"/><stop offset="1" stop-color="#2FD8FF" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="110" cy="190" rx="78" ry="16" fill="url(#pad)"/>
+    <ellipse cx="110" cy="188" rx="62" ry="10" fill="none" stroke="#2FD8FF" stroke-width="2.5" opacity=".8"/>
+    <ellipse cx="110" cy="100" rx="104" ry="34" fill="none" stroke="#FFC928" stroke-width="2.2" opacity=".85" transform="rotate(-12 110 100)" stroke-dasharray="230 60"/>
+    <path d="M110 14l66 24v50c0 46-29 75-66 90-37-15-66-44-66-90V38z" fill="url(#gS1)"/>
+    <path d="M110 30l52 19v40c0 37-23 60-52 73-29-13-52-36-52-73V49z" fill="url(#gS2)"/>
+    <path d="M90 88V76a20 20 0 0140 0v12" fill="none" stroke="url(#lk)" stroke-width="10" stroke-linecap="round"/>
+    <rect x="80" y="86" width="60" height="48" rx="10" fill="url(#lk)"/>
+    <circle cx="110" cy="105" r="7" fill="#0A2A6E"/><rect x="106.5" y="108" width="7" height="14" rx="3.5" fill="#0A2A6E"/>
+  </svg>
+</section>
+
+<div class="meta">
+  <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Last Updated: 13 November 2026</span>
+  <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>App: MRZEE Trading (com.mrzee.trading)</span>
+</div>
+
+<div class="warn"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>
+  <div><b>Education only — not financial advice.</b> Trading is risky. Every idea in the app is for learning.</div></div>
+
+<nav class="tabs" aria-label="Sections"><div class="tabrow" id="tabs">
+  <button class="tab on" data-go="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 11h6M9 15h6M9 19h4" stroke-linecap="round"/></svg>Overview</button>
+  <button class="tab" data-go="s1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></svg>Data &amp; Use</button>
+  <button class="tab" data-go="s4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/><circle cx="16.5" cy="15" r="1.5"/></svg>Payments</button>
+  <button class="tab" data-go="s5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/></svg>Notifications</button>
+  <button class="tab" data-go="s6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg>Security</button>
+  <button class="tab" data-go="s7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 7V4h4v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>Delete Account</button>
+  <button class="tab" data-go="s8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>Contact</button>
+</div></nav>
+
+<div class="sec-t">⚡ At a glance <small>the short version</small></div>
+<div class="glance">
+  <div class="gl"><i style="background:rgba(34,224,122,.14);color:var(--g)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></i><b>No selling</b><small>We never sell or rent your data</small></div>
+  <div class="gl"><i style="background:rgba(47,216,255,.14);color:var(--c)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></i><b>Encrypted</b><small>HTTPS + hashed passwords</small></div>
+  <div class="gl"><i style="background:rgba(167,123,255,.16);color:var(--p)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><path d="M4 4l16 16"/></svg></i><b>No GPS location</b><small>No contacts, camera or mic · photos are never read</small></div>
+  <div class="gl"><i style="background:rgba(255,77,109,.14);color:var(--r)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 7V4h4v3M6 7l1 13h10l1-13"/></svg></i><b>Delete any time</b><small>In the app or on the web</small></div>
+</div>
+
+<div class="sec-t">📖 Details <small>tap a section to open it</small></div>
+<div class="acc" id="acc">
+
+<!-- 1 -->
+<div class="it" id="s1">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#1C2C8F,#2E4BD8)"><svg viewBox="0 0 24 24" fill="none" stroke="#B9C8FF" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3h9l4 4v6"/><path d="M5 3v18h7M8 9h6M8 13h4"/><circle cx="16.5" cy="17.5" r="3"/><path d="M18.7 19.7L21 22" stroke-linecap="round"/></svg></span>
+  <span class="ht"><b>1. What we collect</b><small>The information we may collect to provide and improve the app.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx">
+  <p>We only collect what MRZEE APP needs to work. This table matches what we declare in the <b>Data safety</b> section on Google Play.</p>
+  <div class="tbl">
+   <div class="tr"><span>DATA</span><span class="why">WHY WE NEED IT</span><span>SHARED?</span></div>
+   <div class="tr"><b>👤 Name, username, email</b><span class="why">Create your account and sign you in</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>📞 Phone number</b><span class="why">Optional — only if you add it to your profile</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>🔑 Password</b><span class="why">Sign in — saved only as a one-way hash</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>🌍 Country</b><span class="why">You choose it at sign-up. Sets your local time for sessions, news and reports, and lets us count users per country</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>💎 Plan &amp; dates</b><span class="why">Switch your Premium plan on and off</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>🧾 Purchase / order ID</b><span class="why">Confirm a Google Play purchase</span><span class="pill o">Google Play</span></div>
+   <div class="tr"><b>📱 Random phone ID, model</b><span class="why">One phone per account, stop account sharing</span><span class="pill n">Not shared</span></div>
+   <div class="tr"><b>📓 Journal, notes, settings</b><span class="why">Your own trading journal and chart settings</span><span class="pill y">Phone only</span></div>
+  </div>
+  <p>Your avatar choice and the date you joined are kept with your profile.</p>
+ </div></div></div>
+</div>
+
+<!-- 2 -->
+<div class="it" id="s2">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#0E4A2F,#13703F)"><svg viewBox="0 0 24 24" fill="none" stroke="#5CFFA4" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg></span>
+  <span class="ht"><b>2. What we do NOT collect</b><small>Information we do not access or store.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx"><ul>
+  <li class="no"><b>No card or bank numbers.</b> Google Play handles card details; we never see them.</li>
+  <li class="no"><b>No broker access.</b> We never ask for your broker or trading account login.</li>
+  <li class="no"><b>No GPS location, contacts, files, camera or microphone.</b> Your country is the one you pick yourself — the app never reads your location.</li>
+  <li class="no"><b>We never read your photos.</b> When you press <b>Download</b> on a report, the app only <b>saves</b> that one picture into a "MRZEE" album in your Gallery. It cannot open or see your other photos.</li>
+  <li class="no"><b>No advertising.</b> No ad networks, no ad ID, no ad trackers.</li>
+  <li class="no"><b>No selling.</b> We do not sell, rent or trade your personal data.</li>
+ </ul></div></div></div>
+</div>
+
+<!-- 3 -->
+<div class="it" id="s3">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#5A3A00,#9A6400)"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD24D" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V14M10 20V10M15 20V12M20 20V6M3 21h18"/></svg></span>
+  <span class="ht"><b>3. How we use your data</b><small>How we use the collected information and for what purposes.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx"><ul>
+  <li class="ok">To create your account and sign you in safely.</li>
+  <li class="ok">To show your profile and switch on your Premium plan.</li>
+  <li class="ok">To keep your journal, notes and chart settings.</li>
+  <li class="ok">To reply when you contact us.</li>
+  <li class="ok">To stop account sharing and protect the service from fraud.</li>
+ </ul>
+ <p><b>Where it is kept:</b> your account, profile and plan are stored on a secure cloud database (Supabase). Your journal, notes and chart settings stay <b>on your own phone</b>.</p>
+ <p><b>Market data:</b> to show prices, news and calendar events the app requests public data from services such as Binance, Yahoo Finance, TradingView, Myfxbook, CFTC and Forex Factory. These requests <b>never include your name, email or phone</b>. Like any website, those services can see your internet (IP) address. Past news results may come through our own server, which only passes on public calendar data.</p>
+<p><b>Sign-up emails:</b> your 6-digit sign-up and password-reset codes are sent by our email delivery service (Brevo). It receives only your email address and the code.</p>
+<p><b>Your local time:</b> the country you choose sets the time zone the app uses. Your phone's own time-zone setting may also be used for the same purpose. It is not sent anywhere.</p>
+ </div></div></div>
+</div>
+
+<!-- 4 -->
+<div class="it" id="s4">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#0D3A7A,#1758B8)"><svg viewBox="0 0 24 24" fill="none" stroke="#8FD8FF" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/><circle cx="16.5" cy="15" r="1.5"/></svg></span>
+  <span class="ht"><b>4. Payments</b><small>How Premium works and how payments are handled.</small><span class="gp-m">▶ Google Play Billing</span></span>
+  <span class="gp"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 3l10 9-10 9z" fill="#2FD8FF"/><path d="M4 3l13 7.5-3 1.5z" fill="#22E07A"/><path d="M4 21l13-7.5-3-1.5z" fill="#FF4D6D"/><path d="M17 10.5l3 1.5-3 1.5-3-1.5z" fill="#FFC928"/></svg>Google Play Billing</span>
+  <span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx">
+  <p>On the Google Play version of MRZEE APP, Premium is bought <b>only through Google Play Billing</b>.</p>
+  <ul>
+   <li class="ok"><b>Google keeps your card details.</b> We only receive your plan, purchase date, renewal status and an order ID.</li>
+   <li class="ok"><b>Monthly plans renew automatically</b> until you cancel. Cancel any time in Play Store → Profile → Payments &amp; subscriptions → Subscriptions.</li>
+   <li class="ok"><b>Free trial:</b> new members get one short free Premium trial per phone. It ends on its own.</li>
+   <li class="ok"><b>Refunds</b> follow Google Play's refund policy. You can request one from Google Play.</li>
+  </ul>
+  <p>Premium gives more tools and ideas. It does not promise profits.</p>
+ </div></div></div>
+</div>
+
+<!-- 5 -->
+<div class="it" id="s5">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#3A1C7A,#5C2DB8)"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A8FF" stroke-width="1.9" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/></svg></span>
+  <span class="ht"><b>5. Notifications</b><small>App alerts and your control options.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx">
+  <p>MRZEE APP can show alerts for new ideas, ideas that played out or stopped, price alerts you set, high-impact news, and when your weekly or monthly results report is ready.</p>
+  <ul>
+   <li class="ok">Alerts are made <b>on your phone</b> by the app. No push service or marketing list gets your details.</li>
+   <li class="ok">We ask for permission first. You can say <b>Not now</b> and still use the app.</li>
+   <li class="ok">Turn each alert type on or off inside the app, or switch all of them off in your phone's Settings → Apps → MRZEE Trading → Notifications.</li>
+  </ul>
+ </div></div></div>
+</div>
+
+<!-- 6 -->
+<div class="it" id="s6">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#0B4A8F,#1A74D6)"><svg viewBox="0 0 24 24" fill="none" stroke="#A8E6FF" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/><circle cx="12" cy="15.5" r="1.4" fill="#A8E6FF"/><path d="M12 17v1.8" stroke-linecap="round"/></svg></span>
+  <span class="ht"><b>6. Data security</b><small>How we protect your information and keep it safe.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx"><ul>
+  <li class="ok">All data travels over an <b>encrypted HTTPS</b> connection.</li>
+  <li class="ok">Passwords are stored only as a <b>one-way hash</b> — nobody can read them, not even us.</li>
+  <li class="ok">Each user can only reach their own account data on our database.</li>
+  <li class="ok">A Premium plan works on one phone at a time, which helps stop stolen logins.</li>
+ </ul>
+ <p>No system is 100% safe, so please use a strong password and never share it. MRZEE will <b>never</b> ask for your password, one-time codes or broker login.</p>
+ </div></div></div>
+</div>
+
+<!-- 7 -->
+<div class="it" id="s7">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#6A0F2A,#B01E48)"><svg viewBox="0 0 24 24" fill="none" stroke="#FF9BB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 7V4h4v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></span>
+  <span class="ht"><b>7. Delete your account</b><small>How to permanently remove your account and data.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx">
+  <p>You can delete your account at any time, in two ways:</p>
+  <ul>
+   <li class="ok"><b>In the app:</b> Profile → Settings → <b>Delete my account</b>.</li>
+   <li class="ok"><b>On the web</b> (even if you removed the app): use the link below.</li>
+  </ul>
+  <p><b>What is deleted:</b> your login, username, email, phone number, country, profile, plan and phone sign-in record are removed from our server straight away. Your journal and notes stay on your phone until you remove the app or clear them.</p>
+  <p><b>What we may keep:</b> purchase records that the law requires us to keep, kept separately and only for as long as required.</p>
+  <div class="note">Deleting your account does <b>not</b> cancel a Google Play subscription. Cancel it in Play Store → Subscriptions.</div>
+  <a class="btn red" href="delete.html">🗑 Delete my account on the web</a>
+ </div></div></div>
+</div>
+
+<!-- 8 -->
+<div class="it" id="s8">
+ <button class="hd" aria-expanded="false"><span class="ic" style="background:linear-gradient(135deg,#0A4E5E,#0F8296)"><svg viewBox="0 0 24 24" fill="none" stroke="#7FF0FF" stroke-width="2" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 2-2 2.5-5 2.5"/></svg></span>
+  <span class="ht"><b>8. Contact us</b><small>Get in touch with our support team for any privacy-related questions.</small></span><span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
+ <div class="bd"><div><div class="bx">
+  <p>Questions about your data, this policy or a payment? Reach <b>Mrzee Trading</b> on our official contacts only:</p>
+  <div class="cts">
+   <a href="mailto:mrzeederivtrading@gmail.com"><i style="background:rgba(47,216,255,.14);color:var(--c)">✉</i><span><small>Email</small><b>mrzeederivtrading@gmail.com</b></span></a>
+   <a href="https://t.me/zeeteam44" target="_blank" rel="noopener"><i style="background:rgba(46,139,255,.16);color:#6FB2FF">✈</i><span><small>Telegram</small><b>@zeeteam44</b></span></a>
+  </div>
+  <p><b>Children:</b> MRZEE APP is for people aged <b>18 and over</b>. If you think someone under 18 made an account, contact us and we will delete it.</p>
+  <p><b>Changes:</b> we may update this policy as the app grows. The date at the top always shows the latest version.</p>
+ </div></div></div>
+</div>
+
+</div>
+
+<div class="trust">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="var(--g)" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></svg>Your Data is Protected</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="var(--c)" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Secure &amp; Encrypted</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="var(--g)" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6.5 7-6.5 1.4 0 2.6.3 3.6.8"/><circle cx="17.5" cy="17.5" r="4.5"/><path d="M15.5 17.5l1.5 1.5 2.5-2.8"/></svg>You're in Control</div>
+</div>
+
+<footer class="foot">By using MRZEE Trading, you agree to this Privacy Policy and our <a href="terms.html">Terms of Use</a>.
+  <small>© 2026 Mrzee Trading · com.mrzee.trading · Education only — not financial advice</small></footer>
+</div>
+
+<script>
+(function(){
+  var acc=document.getElementById('acc'), tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function setOpen(it,on){ it.classList.toggle('open',on); it.querySelector('.hd').setAttribute('aria-expanded',on?'true':'false'); }
+  acc.addEventListener('click',function(e){ var h=e.target.closest('.hd'); if(!h) return; var it=h.parentNode; setOpen(it,!it.classList.contains('open')); });
+  var groups={overview:['overview'],s1:['s1','s2','s3'],s4:['s4'],s5:['s5'],s6:['s6'],s7:['s7'],s8:['s8']};
+  var lock=0;
+  function mark(k){ tabs.forEach(function(t){ var on=t.dataset.go===k; t.classList.toggle('on',on); if(on){ var r=t.parentNode; r.scrollTo({left:t.offsetLeft-r.offsetLeft-(r.clientWidth-t.offsetWidth)/2,behavior:'smooth'}); } }); }
+  tabs.forEach(function(t){ t.addEventListener('click',function(){
+    var k=t.dataset.go; mark(k); lock=Date.now();
+    if(k==='overview'){ window.scrollTo({top:0,behavior:'smooth'}); return; }
+    groups[k].forEach(function(id,i){ setOpen(document.getElementById(id), i===0 || k!=='s1' ? true : false); });
+    setTimeout(function(){ document.getElementById(k).scrollIntoView({behavior:'smooth',block:'start'}); },60);
+    if(window.parent===window){ try{ history.replaceState(null,'','#'+k); }catch(_){} }
+  }); });
+  // scroll spy
+  var order=['s1','s2','s3','s4','s5','s6','s7','s8'], toTab={s1:'s1',s2:'s1',s3:'s1',s4:'s4',s5:'s5',s6:'s6',s7:'s7',s8:'s8'};
+  window.addEventListener('scroll',function(){ if(Date.now()-lock<900) return;
+    var cur='overview'; order.forEach(function(id){ if(document.getElementById(id).getBoundingClientRect().top<140) cur=toTab[id]; });
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4) cur='s8';
+    var on=document.querySelector('.tab.on'); if(!on||on.dataset.go!==cur) mark(cur);
+  },{passive:true});
+  // open from link: privacy.html#s7 or #delete
+  var alias={delete:'s7',payments:'s4',notifications:'s5',security:'s6',contact:'s8',data:'s1'};
+  var h=(location.hash||'').slice(1); h=alias[h]||h;
+  if(document.getElementById(h) && h!=='overview'){ var tb=document.querySelector('.tab[data-go="'+(toTab[h]||h)+'"]'); setOpen(document.getElementById(h),true); setTimeout(function(){ if(tb) mark(tb.dataset.go); document.getElementById(h).scrollIntoView({block:'start'}); },150); }
+  // inside MRZEE APP (iframe): links + deep-open go through the app
+  var inApp=window.parent!==window;
+  function tell(m){ try{ window.parent.postMessage(Object.assign({mrzee:1},m),'*'); }catch(e){} }
+  function openSec(id){ id=alias[id]||id; var el=document.getElementById(id); if(!el||id==='overview') return; setOpen(el,true); var tb=document.querySelector('.tab[data-go="'+(toTab[id]||id)+'"]'); if(tb) mark(tb.dataset.go); lock=Date.now(); setTimeout(function(){ el.scrollIntoView({block:'start',behavior:'smooth'}); },80); }
+  window.addEventListener('message',function(e){ var d=e.data||{}; if(d.mrzeeOpen) openSec(d.mrzeeOpen); });
+  if(inApp){ document.documentElement.classList.add('inapp');
+    var db=document.querySelector('.btn.red'); if(db) db.textContent='🗑 Delete my account';
+    document.addEventListener('click',function(e){ var a=e.target.closest('a[href]'); if(!a) return; var h=a.getAttribute('href'); e.preventDefault();
+      if(h==='delete.html') tell({act:'delete'}); else if(h==='terms.html') tell({act:'terms'}); else tell({act:'link',url:h}); });
+  }
+  document.getElementById('back').addEventListener('click',function(){
+    if(inApp){ tell({act:'close'}); return; }
+    if(history.length>1) history.back(); else location.href='./';
+  });
+})();
+</script>
+</body>
+</html>
